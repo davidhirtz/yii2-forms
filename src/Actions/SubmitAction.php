@@ -19,7 +19,6 @@ class SubmitAction extends Action
 
     public function run(): Response
     {
-        /** @var Form $form */
         $form = Yii::createObject($this->form);
         $request = Application::current()->getRequest();
         $response = Application::current()->getResponse();
